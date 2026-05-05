@@ -1,0 +1,132 @@
+Olá! Recebi suas informações do entrevistador.
+
+Vejo que você escolheu Carreira em Dados / Inteligência Artificial e tem 16 horas por semana para estudar. Perfeito!
+
+Vou montar agora seu plano completo personalizado...
+
+🧩 VISÃO DO DIA A DIA
+
+Como é o trabalho de um(a) profissional de Dados/IA:
+
+Coletar, limpar e organizar dados de diferentes fontes
+Criar consultas e pipelines de dados (ETL/ELT)
+Desenvolver modelos simples de análise ou machine learning
+Automatizar processos e relatórios
+Trabalhar junto com times de negócio para gerar insights
+
+🧠 MAPA DE SKILLS
+
+CORE SKILLS (essenciais):
+
+SQL avançado e modelagem de dados
+Python para análise e automação
+Fundamentos de estatística e lógica
+
+NICE-TO-HAVE (complementares):
+
+Machine Learning básico
+Cloud (AWS, Azure ou GCP)
+
+FERRAMENTAS E TECNOLOGIAS:
+
+Python (Pandas, NumPy)
+Banco de dados (Oracle, PostgreSQL)
+Power BI ou ferramentas de visualização
+
+📅 ROADMAP DE 90 DIAS
+
+ADAPTADO PARA: 16 horas/semana
+
+MÊS 1 - FUNDAMENTOS
+
+SEMANA 1-2:
+
+Revisar SQL avançado (JOINs, CTEs, funções analíticas)
+Iniciar Python para dados (variáveis, listas, loops)
+
+SEMANA 3-4:
+
+Trabalhar com Pandas (leitura de CSV, limpeza de dados)
+Criar pequenos scripts de automação (ex: leitura de Excel + banco)
+
+MÊS 2 - PRÁTICA
+
+SEMANA 5-6:
+
+Construir análises completas com dados reais
+Criar dashboards simples (Power BI ou similar)
+
+SEMANA 7-8:
+
+Introdução a Machine Learning (regressão simples)
+Automatizar pipeline: extrair → transformar → salvar
+
+MÊS 3 - PORTFÓLIO E PREPARAÇÃO
+
+SEMANA 9-10:
+
+Iniciar projeto de portfólio completo
+Subir código no GitHub com documentação
+
+SEMANA 11-12:
+
+Simular entrevistas técnicas
+Refinar projeto e adicionar melhorias
+
+🚀 PROJETO DE PORTFÓLIO
+
+PROJETO: Sistema de Análise e Automação de Dados
+
+O QUE FAZER:
+Criar um sistema que coleta dados (CSV ou banco), trata esses dados com Python, armazena em banco e gera relatórios automáticos.
+
+ENTREGÁVEIS:
+
+Script Python de ETL
+Banco de dados estruturado
+Dashboard ou relatório com insights
+
+CRITÉRIOS DE ACEITAÇÃO:
+
+Dados sendo processados automaticamente
+Código organizado e documentado
+Insights claros (gráficos ou tabelas)
+
+DICA:
+Aproveite sua experiência com PL/SQL e integre com Python — isso é um diferencial gigante no mercado.
+
+💬 ROTEIRO DE ENTREVISTAS
+
+PERGUNTA 1: Fale sobre você
+COMO RESPONDER:
+"Sou desenvolvedor com experiência em PL/SQL e estou evoluindo para a área de dados, focando em automação, análise e integração com Python. Já desenvolvi projetos que conectam banco de dados com processamento automatizado."
+
+PERGUNTA 2: Como você trabalha com dados?
+COMO RESPONDER:
+"Eu começo entendendo a origem dos dados, faço limpeza e transformação com SQL ou Python, e depois organizo para gerar insights ou alimentar sistemas."
+
+PERGUNTA 3: Já trabalhou com grandes volumes de dados?
+COMO RESPONDER:
+"Sim, principalmente com bancos Oracle. Trabalhei com consultas otimizadas e uso de funções analíticas para melhorar performance."
+
+PERGUNTA 4: Como você resolve problemas?
+COMO RESPONDER:
+"Quebro o problema em partes menores, testo hipóteses e uso dados para validar soluções. Também costumo automatizar tarefas repetitivas."
+
+PERGUNTA 5: Por que quer migrar para dados/IA?
+COMO RESPONDER:
+"Porque vejo grande valor em transformar dados em decisões e automatizações. Quero evoluir para criar soluções inteligentes que impactem diretamente o negócio."
+
+🎓 TRILHA DIO RECOMENDADA
+
+TRILHA: Formação Python para Data Science
+
+POR QUE ESSA TRILHA:
+Ela conecta diretamente com seu objetivo, reforçando Python, análise de dados e primeiros passos em IA — exatamente o que você precisa para transição/crescimento.
+
+PRÓXIMOS PASSOS:
+
+Acesse dio.me
+Busque por "Formação Python para Data Science"
+Inscreva-se gratuitamente
+Siga o cronograma junto com este roadmap
